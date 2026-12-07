@@ -2,7 +2,7 @@
 
 产品设计与摄影作品集。当前发布版包含 486 张摄影作品。
 
-网站：https://hhahahaha255.github.io
+网站：https://season-studio-xc.github.io
 
 GitHub Pages 使用 main 分支根目录发布。这里是已构建的静态网站，
 不需要安装依赖。每个项目、摄影主题和照片详情均有独立页面，支持直接打开与刷新。
