@@ -1,0 +1,10 @@
+{
+  "simpleIconsVersion": "16.36.0",
+  "icons": {
+    "autocad": "autocad",
+    "rhino": "rhinoceros",
+    "blender": "blender"
+  },
+  "source": "https://github.com/simple-icons/simple-icons",
+  "additional": "Illustrator and Photoshop line marks from https://github.com/devicons/devicon"
+}

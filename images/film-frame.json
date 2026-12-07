@@ -1,0 +1,11 @@
+{
+  "src": "/images/film-frame.png",
+  "width": 1487,
+  "height": 1058,
+  "format": "RGBA PNG",
+  "window": { "x": 137, "y": 164, "width": 1245, "height": 732 },
+  "windowPercent": { "left": 9.213, "top": 15.501, "width": 83.726, "height": 69.187 },
+  "photoAspectRatio": 1.5,
+  "recommendedStageAspectRatio": 1.2395,
+  "notes": "Generated with native image_gen transparent background. Central window has alpha 0. Edge grain is matte black with fine perforations. Stage ratio is calculated so a 3:2 photo fits opening without distorting photo; only overlay frame is gently rescaled in height. Preserve original photo aspect. Outside corner has alpha 1 (visually transparent)."
+}

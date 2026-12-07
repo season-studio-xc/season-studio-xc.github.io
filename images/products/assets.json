@@ -1,0 +1,354 @@
+{
+  "coza": {
+    "title": "咖啡渣手摇咖啡套装",
+    "en": "COZA coffee-grounds set",
+    "cover": "/images/products/coza/cover.jpg",
+    "gallery": [
+      {
+        "role": "cover",
+        "src": "/images/products/coza/cover.jpg",
+        "page": 14,
+        "source_image": "IM74.jpg",
+        "label": "湖边咖啡套装场景渲染",
+        "kind": "render",
+        "width": 1700,
+        "height": 956
+      },
+      {
+        "role": "material",
+        "src": "/images/products/coza/material.jpg",
+        "page": 6,
+        "source_image": "IM41.jpg",
+        "label": "咖啡渣复合材料配方样本",
+        "kind": "material-study",
+        "width": 676,
+        "height": 958
+      },
+      {
+        "role": "structure",
+        "src": "/images/products/coza/structure.jpg",
+        "page": 9,
+        "source_image": "IM55.jpg",
+        "label": "咖啡套装整体造型与开口渲染",
+        "kind": "render",
+        "width": 1511,
+        "height": 1250
+      },
+      {
+        "role": "mechanism",
+        "src": "/images/products/coza/mechanism.jpg",
+        "page": 11,
+        "source_image": "IM61.jpg",
+        "label": "手摇磨豆机爆炸结构图",
+        "kind": "render",
+        "width": 1001,
+        "height": 1250
+      },
+      {
+        "role": "assembly",
+        "src": "/images/products/coza/assembly.jpg",
+        "page": 12,
+        "source_image": "IM66.jpg",
+        "label": "套装零件与连接关系",
+        "kind": "render",
+        "width": 1700,
+        "height": 954
+      }
+    ]
+  },
+  "sling": {
+    "title": "儿童就医减压背带",
+    "en": "Pediatric calming sling",
+    "cover": "/images/products/sling/cover.jpg",
+    "gallery": [
+      {
+        "role": "cover",
+        "src": "/images/products/sling/cover.jpg",
+        "page": 15,
+        "source_image": "IM77.jpg",
+        "label": "背带设计主图",
+        "kind": "render",
+        "width": 1008,
+        "height": 1250
+      },
+      {
+        "role": "structure",
+        "src": "/images/products/sling/structure.jpg",
+        "page": 19,
+        "source_image": "IM90.jpg",
+        "label": "传感器与气囊分层结构渲染",
+        "kind": "render",
+        "width": 1700,
+        "height": 956
+      },
+      {
+        "role": "detail",
+        "src": "/images/products/sling/detail.jpg",
+        "page": 20,
+        "source_image": "IM94.jpg",
+        "label": "可触摸充气玩具细节渲染",
+        "kind": "render",
+        "width": 1700,
+        "height": 956
+      },
+      {
+        "role": "prototype",
+        "src": "/images/products/sling/prototype.jpg",
+        "page": 23,
+        "source_image": "IM106.jpg",
+        "label": "成人演示中的充气与穿戴原型记录",
+        "kind": "prototype-photo",
+        "width": 1700,
+        "height": 958
+      },
+      {
+        "role": "outcome",
+        "src": "/images/products/sling/outcome.jpg",
+        "page": 24,
+        "source_image": "IM111.jpg",
+        "label": "使用场景呈现",
+        "kind": "scene-visual",
+        "width": 1024,
+        "height": 684
+      }
+    ]
+  },
+  "path": {
+    "title": "夜间引导发光步道",
+    "en": "Luminous walking path",
+    "cover": "/images/products/path/cover.jpg",
+    "gallery": [
+      {
+        "role": "cover",
+        "src": "/images/products/path/cover.jpg",
+        "page": 25,
+        "source_image": "IM114.jpg",
+        "label": "发光步道设计主图",
+        "kind": "scene-visual",
+        "width": 1700,
+        "height": 844
+      },
+      {
+        "role": "material",
+        "src": "/images/products/path/material.jpg",
+        "page": 28,
+        "source_image": "IM122.jpg",
+        "label": "三种发光材料配比实验",
+        "kind": "material-study",
+        "width": 1010,
+        "height": 230
+      },
+      {
+        "role": "sample",
+        "src": "/images/products/path/sample.jpg",
+        "page": 30,
+        "source_image": "IM132.jpg",
+        "label": "暗环境中的发光实体样块记录",
+        "kind": "prototype-photo",
+        "width": 1166,
+        "height": 958
+      },
+      {
+        "role": "drainage",
+        "src": "/images/products/path/drainage.jpg",
+        "page": 31,
+        "source_image": "IM135.jpg",
+        "label": "沟槽注水与排水记录",
+        "kind": "prototype-photo",
+        "width": 1700,
+        "height": 956
+      },
+      {
+        "role": "outcome",
+        "src": "/images/products/path/outcome.jpg",
+        "page": 32,
+        "source_image": "IM140.jpg",
+        "label": "实体样块整体表现",
+        "kind": "prototype-photo",
+        "width": 1700,
+        "height": 843
+      }
+    ]
+  },
+  "algae": {
+    "title": "藻基工业废气净化器",
+    "en": "Algae industrial purifier",
+    "cover": "/images/products/algae/cover.jpg",
+    "gallery": [
+      {
+        "role": "cover",
+        "src": "/images/products/algae/cover.jpg",
+        "page": 33,
+        "source_image": "IM143.jpg",
+        "label": "净化设备设计主图",
+        "kind": "render",
+        "width": 1700,
+        "height": 844
+      },
+      {
+        "role": "material",
+        "src": "/images/products/algae/material.jpg",
+        "page": 37,
+        "source_image": "IM154.jpg",
+        "label": "多孔塑料载体材料实验",
+        "kind": "material-study",
+        "width": 978,
+        "height": 1126
+      },
+      {
+        "role": "structure",
+        "src": "/images/products/algae/structure.jpg",
+        "page": 39,
+        "source_image": "IM164.jpg",
+        "label": "特斯拉阀流道结构",
+        "kind": "render",
+        "width": 1700,
+        "height": 900
+      },
+      {
+        "role": "service",
+        "src": "/images/products/algae/service.jpg",
+        "page": 40,
+        "source_image": "IM168.jpg",
+        "label": "独立舱门维护操作渲染",
+        "kind": "render",
+        "width": 1700,
+        "height": 956
+      },
+      {
+        "role": "outcome",
+        "src": "/images/products/algae/outcome.jpg",
+        "page": 41,
+        "source_image": "IM173.jpg",
+        "label": "可拆卸藻类模块最终渲染",
+        "kind": "render",
+        "width": 1700,
+        "height": 843
+      }
+    ]
+  },
+  "dinghu": {
+    "title": "鼎湖山文创露营灯",
+    "en": "Dinghu cultural camping light",
+    "cover": "/images/products/dinghu/cover.jpg",
+    "gallery": [
+      {
+        "role": "cover",
+        "src": "/images/products/dinghu/cover.jpg",
+        "page": 42,
+        "source_image": "IM176.jpg",
+        "label": "露营灯设计主图",
+        "kind": "render",
+        "width": 1700,
+        "height": 843
+      },
+      {
+        "role": "process",
+        "src": "/images/products/dinghu/process.jpg",
+        "page": 44,
+        "source_image": "IM181.jpg",
+        "label": "支架形态迭代方案渲染",
+        "kind": "render",
+        "width": 1700,
+        "height": 955
+      },
+      {
+        "role": "structure",
+        "src": "/images/products/dinghu/structure.jpg",
+        "page": 45,
+        "source_image": "IM186.jpg",
+        "label": "灯光模块与音箱分体结构",
+        "kind": "render",
+        "width": 1668,
+        "height": 1250
+      },
+      {
+        "role": "cmf",
+        "src": "/images/products/dinghu/cmf.jpg",
+        "page": 48,
+        "source_image": "IM196.jpg",
+        "label": "黑白深灰三种中性色方案",
+        "kind": "render",
+        "width": 1667,
+        "height": 766
+      },
+      {
+        "role": "outcome",
+        "src": "/images/products/dinghu/outcome.jpg",
+        "page": 49,
+        "source_image": "IM199.jpg",
+        "label": "营地共享租赁站场景渲染",
+        "kind": "render",
+        "width": 1700,
+        "height": 956
+      }
+    ]
+  },
+  "biotrax": {
+    "title": "BIOTRAX 思辨装置",
+    "en": "BIOTRAX speculative object",
+    "cover": "/images/products/biotrax/cover.jpg",
+    "gallery": [
+      {
+        "role": "cover",
+        "src": "/images/products/biotrax/cover.jpg",
+        "page": 50,
+        "source_image": "IM202.jpg",
+        "label": "机械公鸡装置设计主图",
+        "kind": "render",
+        "width": 1700,
+        "height": 843
+      },
+      {
+        "role": "process",
+        "src": "/images/products/biotrax/process.jpg",
+        "page": 52,
+        "source_image": "IM208.jpg",
+        "label": "分件模型与装配设计",
+        "kind": "render",
+        "width": 1700,
+        "height": 953
+      },
+      {
+        "role": "structure",
+        "src": "/images/products/biotrax/structure.jpg",
+        "page": 53,
+        "source_image": "IM212.jpg",
+        "label": "电子元件与机械机构布局",
+        "kind": "render",
+        "width": 1700,
+        "height": 956
+      },
+      {
+        "role": "mechanism",
+        "src": "/images/products/biotrax/mechanism.jpg",
+        "page": 55,
+        "source_image": "IM224.jpg",
+        "label": "纸带机构设计",
+        "kind": "render",
+        "width": 1700,
+        "height": 956
+      },
+      {
+        "role": "prototype",
+        "src": "/images/products/biotrax/prototype.jpg",
+        "page": 57,
+        "source_image": "IM233.jpg",
+        "label": "3D打印机械公鸡实体原型",
+        "kind": "prototype-photo",
+        "width": 1263,
+        "height": 1250
+      }
+    ]
+  },
+  "_source": {
+    "document": "杨鑫辰_产品设计作品集_BIOTRAX实物强化版_v7.pdf",
+    "method": "pypdf original embedded image bytes; no crop, retouch, rescale or synthetic replacement",
+    "notes": [
+      "Page 23 adult demonstration is not pediatric clinical outcome evidence.",
+      "Page 30 selected image shows a luminous physical sample in a dark environment.",
+      "Algae maintenance imagery is rendering, not a physical maintenance test.",
+      "BIOTRAX static printed prototype image does not prove functioning motion."
+    ]
+  }
+}
